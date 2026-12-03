@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pol</title>
+    <style>
+        body {
+            background: radial-gradient(#641919, #101010);
+            height: 100vh;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            perspective: 900px;
+        }
+
+        .marco {
+            background-color: #101010;
+            padding: 12px;
+            border: 3px solid #FCE300;
+            position: relative;
+
+            box-shadow:
+                10px 10px 0 #D92323,
+                20px 20px 0 #34352D,
+                30px 30px 40px black;
+
+            transform: rotateY(-18deg) rotateX(9deg);
+            transition: 0.6s;
+        }
+
+        .marco:hover {
+            transform: rotateY(18deg) rotateX(-9deg) scale(1.08);
+        }
+
+        .foto {
+            width: 320px;
+            height: 400px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .cinta {
+            position: absolute;
+            width: 100px;
+            height: 22px;
+            background-color: #FCE300;
+            transform: rotate(-35deg);
+        }
+
+        .uno {
+            top: 0;
+            left: -30px;
+        }
+
+        .dos {
+            bottom: 0;
+            right: -30px;
+        }
+
+        header {
+            text-align: center;
+             margin-bottom: 35px;
+        }
+
+        .titulo {
+            font-family: Impact, sans-serif;
+            font-size: 65px;
+            color: #E8E5DC;
+            letter-spacing: 8px;
+            margin: 10px;
+            text-shadow:
+                3px 3px #D92323,
+                6px 6px #A91D22,
+                9px 9px #101010;
+            border-bottom: 5px solid #FCE300;
+            padding-bottom: 10px;
+        }
+
+        .subtitulo {
+            color: #FCE300;
+            font-family: Arial, sans-serif;
+            font-size: 12px;
+            letter-spacing: 5px;
+        }
+
+        .simbolo {
+            color: #E8E5DC;
+            font-size: 25px;
+            margin: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <p class="subtitulo">THE FEW • THE PROUD</p>
+        <h1 class="titulo">OLDIES <br>STATION</h1>
+        <p class="simbolo">|–/</p>
+    </header>
+    <div class="marco">
+        <div class="cinta uno"></div>
+        <img src="pol.jpeg" alt="POL" title="POL" class="foto">
+        <div class="cinta dos"></div>
+    </div>
+</body>
+</html>
